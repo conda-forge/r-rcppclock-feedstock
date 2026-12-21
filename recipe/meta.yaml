@@ -3,7 +3,7 @@
 
 package:
   name: r-rcppclock
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ebf046603c95a635c9bc83d9fd4b5b973dc0f1628ba4e88215cdac989cd1a940
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
